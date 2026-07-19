@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 60" width="120" height="60">
+  <rect width="120" height="60" rx="6" fill="#0066CC"/>
+  <text x="60" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#fff">SOC 2</text>
+  <text x="60" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#fff">Type II</text>
+</svg>

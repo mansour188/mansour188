@@ -1,29 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 80" width="800" height="80">
   <style>
     @keyframes typing {
       0%, 100% { opacity: 0; }
-      10%, 90% { opacity: 1; }
+      25%, 75% { opacity: 1; }
     }
     .line {
-      font-family: 'Monaco', 'Courier New', monospace;
-      font-size: 28px;
-      font-weight: 600;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+      font-size: 32px;
+      font-weight: 700;
       fill: #58a6ff;
-      animation: typing 16s infinite;
+      animation: typing 12s ease-in-out infinite;
     }
-    .line:nth-child(2) { animation-delay: 4s; }
-    .line:nth-child(3) { animation-delay: 8s; }
-    .line:nth-child(4) { animation-delay: 12s; }
+    .line:nth-child(2) { animation-delay: 3s; }
+    .line:nth-child(3) { animation-delay: 6s; }
+    .line:nth-child(4) { animation-delay: 9s; }
     .cursor {
-      animation: blink 1s step-end infinite;
+      animation: blink 0.8s step-end infinite;
+      fill: #58a6ff;
     }
     @keyframes blink {
       50% { opacity: 0; }
     }
   </style>
-  <text class="line" x="20" y="50" opacity="0">Cloud &amp; DevOps Engineer</text>
-  <text class="line" x="20" y="50" opacity="0">AWS Infrastructure Specialist</text>
-  <text class="line" x="20" y="50" opacity="0">Kubernetes Enthusiast</text>
-  <text class="line" x="20" y="50" opacity="0">Building Reliable Cloud Platforms</text>
-  <text class="cursor" x="980" y="50" fill="#58a6ff">|</text>
+
+  <!-- Background for better visibility -->
+  <rect width="800" height="80" fill="transparent"/>
+
+  <!-- Animated text lines -->
+  <text class="line" x="10" y="50" opacity="0">Cloud &amp; DevOps Engineer</text>
+  <text class="line" x="10" y="50" opacity="0">AWS Infrastructure Specialist</text>
+  <text class="line" x="10" y="50" opacity="0">Kubernetes Orchestration Expert</text>
+  <text class="line" x="10" y="50" opacity="0">Building Scalable Cloud Platforms</text>
+
+  <!-- Blinking cursor -->
+  <text class="cursor" x="760" y="50" font-size="40" font-weight="700">|</text>
 </svg>

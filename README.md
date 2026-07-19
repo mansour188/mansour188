@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Ben Ahmed Mansour
 
-<img src="./assets/typing.svg" alt="Typing SVG" />
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Cloud+%26+DevOps+Engineer;AWS+Infrastructure+Specialist;Kubernetes+Orchestration+Expert;Building+Scalable+Cloud+Platforms)](https://git.io/typing-svg)
 
 ### Cloud Infrastructure & DevOps Engineer
 **2+ Years of Production Experience | AWS & GCP | Kubernetes | Terraform**
@@ -89,6 +89,9 @@ I'm a **Cloud Infrastructure & DevOps Engineer** with hands-on production experi
 <p>
   <img src="./assets/icons/security/iam.svg" alt="IAM" width="50" height="50"/>
   <img src="./assets/icons/security/vault.svg" alt="Vault" width="50" height="50"/>
+  <img src="./assets/icons/security/soc2.svg" alt="SOC 2" width="50" height="50"/>
+  <img src="./assets/icons/security/drata.svg" alt="Drata" width="50" height="50"/>
+  <img src="./assets/icons/security/vanta.svg" alt="Vanta" width="50" height="50"/>
 </p>
 
 **Security**: AWS WAF, IAM least-privilege policies, Kubernetes RBAC  
@@ -204,16 +207,14 @@ Built a production-grade on-premises Kubernetes platform from the ground up:
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img src="./assets/github-stats.svg" alt="GitHub Stats" />
-  <img src="./assets/github-streak.svg" alt="GitHub Streak" />
-</div>
+  
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mansour188&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=e6edf3&count_private=true)
 
-> **Note**: The statistics above are placeholders. To display live GitHub stats, consider using:
-> - [GitHub Stats Card](https://github.com/anuraghazra/github-readme-stats)
-> - [GitHub Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats)
-> - [GitHub Profile Trophy](https://github.com/ryo-ma/github-profile-trophy)
-> 
-> These can be integrated via GitHub Actions to keep stats updated automatically.
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mansour188&theme=dark&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mansour188&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=e6edf3)
+
+</div>
 
 ---
 
