@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100">
+  <style>
+    @keyframes typing {
+      0%, 100% { opacity: 0; }
+      10%, 90% { opacity: 1; }
+    }
+    .line {
+      font-family: 'Monaco', 'Courier New', monospace;
+      font-size: 28px;
+      font-weight: 600;
+      fill: #58a6ff;
+      animation: typing 16s infinite;
+    }
+    .line:nth-child(2) { animation-delay: 4s; }
+    .line:nth-child(3) { animation-delay: 8s; }
+    .line:nth-child(4) { animation-delay: 12s; }
+    .cursor {
+      animation: blink 1s step-end infinite;
+    }
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+  </style>
+  <text class="line" x="20" y="50" opacity="0">Cloud &amp; DevOps Engineer</text>
+  <text class="line" x="20" y="50" opacity="0">AWS Infrastructure Specialist</text>
+  <text class="line" x="20" y="50" opacity="0">Kubernetes Enthusiast</text>
+  <text class="line" x="20" y="50" opacity="0">Building Reliable Cloud Platforms</text>
+  <text class="cursor" x="980" y="50" fill="#58a6ff">|</text>
+</svg>

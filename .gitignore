@@ -1,0 +1,31 @@
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editor directories
+.vscode/
+.idea/
+*.sublime-*
+
+# Backup files
+*.bak
+*.backup
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Personal notes (if you add them later)
+notes/
+TODO.md
+.notes/
+
+# Personal documents (keep private)
+*.pdf
+mansour-ben-ahmed-cv.pdf

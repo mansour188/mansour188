@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 195" width="495" height="195">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1f6feb;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="495" height="195" rx="4.5" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+
+  <text x="25" y="35" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600" fill="#e6edf3">
+    GitHub Stats - mansour188
+  </text>
+
+  <text x="25" y="70" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#8b949e">
+    Total Stars Earned:
+  </text>
+  <text x="200" y="70" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#58a6ff">
+    Dynamic
+  </text>
+
+  <text x="25" y="95" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#8b949e">
+    Total Commits:
+  </text>
+  <text x="200" y="95" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#58a6ff">
+    Dynamic
+  </text>
+
+  <text x="25" y="120" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#8b949e">
+    Total PRs:
+  </text>
+  <text x="200" y="120" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#58a6ff">
+    Dynamic
+  </text>
+
+  <text x="25" y="145" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#8b949e">
+    Total Issues:
+  </text>
+  <text x="200" y="145" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#58a6ff">
+    Dynamic
+  </text>
+
+  <text x="25" y="175" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#7d8590">
+    Note: This is a static placeholder. Use GitHub Actions to generate real stats.
+  </text>
+</svg>
